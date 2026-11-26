@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Water droplet and waves banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#010a2e"/><stop offset=".55" stop-color="#03045e"/><stop offset="1" stop-color="#0077b6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".45" r=".5">
+      <stop offset="0" stop-color="#00b4d8" stop-opacity=".55"/><stop offset="1" stop-color="#00b4d8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="drop" x1=".2" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#caf0f8"/><stop offset=".5" stop-color="#48cae4"/><stop offset="1" stop-color="#0077b6"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#90e0ef" stop-opacity=".35"/><stop offset="1" stop-color="#90e0ef" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="1000" height="300" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1000" height="300" fill="url(#bg)"/>
+    <ellipse cx="500" cy="130" rx="420" ry="170" fill="url(#glow)"><animate attributeName="opacity" values=".7;1;.7" dur="5s" repeatCount="indefinite"/></ellipse>
+
+    <!-- light rays -->
+    <g>
+      <polygon points="380,0 440,0 560,300 420,300" fill="url(#ray)"/>
+      <polygon points="560,0 590,0 760,300 680,300" fill="url(#ray)"/>
+      <polygon points="250,0 270,0 300,300 190,300" fill="url(#ray)"/>
+      <animate attributeName="opacity" values=".4;1;.4" dur="7s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- bubbles -->
+    <circle cx="271" cy="300" r="4" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="6.6s" begin="3.2s" repeatCount="indefinite"/><animate attributeName="cx" values="271;255;271" dur="6.6s" begin="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="6.6s" begin="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="122" cy="300" r="2" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="6.1s" begin="4.4s" repeatCount="indefinite"/><animate attributeName="cx" values="122;115;122" dur="6.1s" begin="4.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="6.1s" begin="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="849" cy="300" r="2" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="7.3s" begin="4.3s" repeatCount="indefinite"/><animate attributeName="cx" values="849;841;849" dur="7.3s" begin="4.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="7.3s" begin="4.3s" repeatCount="indefinite"/></circle>
+    <circle cx="828" cy="300" r="3" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="11.0s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="cx" values="828;804;828" dur="11.0s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="11.0s" begin="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="878" cy="300" r="4" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="10.8s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="cx" values="878;872;878" dur="10.8s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="10.8s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="326" cy="300" r="4" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="6.5s" begin="4.8s" repeatCount="indefinite"/><animate attributeName="cx" values="326;343;326" dur="6.5s" begin="4.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="6.5s" begin="4.8s" repeatCount="indefinite"/></circle>
+    <circle cx="427" cy="300" r="7" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="7.5s" begin="2.0s" repeatCount="indefinite"/><animate attributeName="cx" values="427;419;427" dur="7.5s" begin="2.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="7.5s" begin="2.0s" repeatCount="indefinite"/></circle>
+    <circle cx="121" cy="300" r="7" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="11.0s" begin="0.1s" repeatCount="indefinite"/><animate attributeName="cx" values="121;114;121" dur="11.0s" begin="0.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="11.0s" begin="0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="616" cy="300" r="4" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="11.1s" begin="4.1s" repeatCount="indefinite"/><animate attributeName="cx" values="616;617;616" dur="11.1s" begin="4.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="11.1s" begin="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="463" cy="300" r="7" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="7.7s" begin="3.6s" repeatCount="indefinite"/><animate attributeName="cx" values="463;452;463" dur="7.7s" begin="3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="7.7s" begin="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="342" cy="300" r="4" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="10.9s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="cx" values="342;319;342" dur="10.9s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="10.9s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="503" cy="300" r="4" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="9.1s" begin="5.2s" repeatCount="indefinite"/><animate attributeName="cx" values="503;522;503" dur="9.1s" begin="5.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="9.1s" begin="5.2s" repeatCount="indefinite"/></circle>
+    <circle cx="381" cy="300" r="3" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="12.0s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="cx" values="381;382;381" dur="12.0s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="12.0s" begin="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="965" cy="300" r="3" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="9.8s" begin="3.5s" repeatCount="indefinite"/><animate attributeName="cx" values="965;951;965" dur="9.8s" begin="3.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="9.8s" begin="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="394" cy="300" r="5" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="10.5s" begin="2.6s" repeatCount="indefinite"/><animate attributeName="cx" values="394;404;394" dur="10.5s" begin="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="10.5s" begin="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="233" cy="300" r="4" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="6.6s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="cx" values="233;222;233" dur="6.6s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="6.6s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="314" cy="300" r="7" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="9.7s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="cx" values="314;310;314" dur="9.7s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="9.7s" begin="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="211" cy="300" r="4" fill="none" stroke="#caf0f8" stroke-opacity=".5" stroke-width="1.2"><animate attributeName="cy" values="300;-20" dur="8.8s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="cx" values="211;230;211" dur="8.8s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="8.8s" begin="0.3s" repeatCount="indefinite"/></circle>
+    
+
+    <!-- concentric ripples -->
+    <g fill="none" stroke="#90e0ef" stroke-width="2">
+      <ellipse cx="500" cy="212" rx="10" ry="3"><animate attributeName="rx" values="10;260" dur="4s" begin="0s" repeatCount="indefinite"/><animate attributeName="ry" values="3;40" dur="4s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="4s" begin="0s" repeatCount="indefinite"/></ellipse><ellipse cx="500" cy="212" rx="10" ry="3"><animate attributeName="rx" values="10;260" dur="4s" begin="1.33s" repeatCount="indefinite"/><animate attributeName="ry" values="3;40" dur="4s" begin="1.33s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="4s" begin="1.33s" repeatCount="indefinite"/></ellipse><ellipse cx="500" cy="212" rx="10" ry="3"><animate attributeName="rx" values="10;260" dur="4s" begin="2.66s" repeatCount="indefinite"/><animate attributeName="ry" values="3;40" dur="4s" begin="2.66s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="4s" begin="2.66s" repeatCount="indefinite"/></ellipse>
+    </g>
+
+    <!-- droplet (hovering) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-8;0,0" dur="4s" repeatCount="indefinite"/>
+      <ellipse cx="500" cy="205" rx="46" ry="9" fill="#000" opacity=".25"/>
+      <path d="M500 55 C500 55 440 125 440 160 A60 60 0 0 0 560 160 C560 125 500 55 500 55 Z" fill="url(#drop)"/>
+      <path d="M500 55 C500 55 440 125 440 160 A60 60 0 0 0 560 160 C560 125 500 55 500 55 Z" fill="none" stroke="#caf0f8" stroke-opacity=".6" stroke-width="2"/>
+      <path d="M462 150 A38 38 0 0 0 480 192" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6" stroke-linecap="round"/>
+      <ellipse cx="478" cy="120" rx="6" ry="14" fill="#fff" opacity=".55" transform="rotate(25 478 120)"/>
+    </g>
+
+    <!-- waves: back to front -->
+    <path d="M0 225 Q125 195 250 225 T500 225 T750 225 T1000 225 T1250 225 T1500 225 V300 H0 Z" fill="#0096c7" fill-opacity=".45">
+      <animateTransform attributeName="transform" type="translate" values="0,0;-500,0" dur="16s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-500 245 Q-375 218 -250 245 T0 245 T250 245 T500 245 T750 245 T1000 245 V300 H-500 Z" fill="#00b4d8" fill-opacity=".5">
+      <animateTransform attributeName="transform" type="translate" values="0,0;500,0" dur="11s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 268 Q125 248 250 268 T500 268 T750 268 T1000 268 T1250 268 T1500 268 V300 H0 Z" fill="#03045e" fill-opacity=".85">
+      <animateTransform attributeName="transform" type="translate" values="0,0;-500,0" dur="8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
