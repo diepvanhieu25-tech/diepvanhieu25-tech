@@ -75,7 +75,7 @@ Mình coi trọng code rõ ràng, có kiểm thử, và được làm ra để d
       <img src="https://img.shields.io/badge/MySQL-0A1A3A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL">
     </td>
     <td width="50%" valign="top">
-      <h3><img src="assets/icons/list-checks.svg" width="22" height="22" alt="" align="absmiddle">&nbsp;<a href="https://github.com/diepvanhieu25-tech/personal-task-manager">Personal Task Manager</a></h3>
+      <h3><img src="assets/icons/list-checks.svg" width="22" height="22" alt="" align="absmiddle">&nbsp;Personal Task Manager</h3>
       <p><strong>Vấn đề:</strong> Công việc hằng ngày nằm rải rác khắp ghi chú, tin nhắn và trí nhớ, nên rất dễ bỏ sót việc quan trọng.</p>
       <p><strong>Giải pháp:</strong> Ứng dụng quản lý công việc cá nhân, gom mọi thứ về một nơi.</p>
       <p><strong>Trạng thái:</strong> <img src="https://img.shields.io/badge/T%E1%BA%A1m_d%E1%BB%ABng-475569?style=flat-square" alt="Tạm dừng"> sẽ quay lại sau</p>

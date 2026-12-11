@@ -75,7 +75,7 @@ I care about code that is clear, tested, and built to be used, not just demoed.
       <img src="https://img.shields.io/badge/MySQL-0A1A3A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL">
     </td>
     <td width="50%" valign="top">
-      <h3><img src="assets/icons/list-checks.svg" width="22" height="22" alt="" align="absmiddle">&nbsp;<a href="https://github.com/diepvanhieu25-tech/personal-task-manager">Personal Task Manager</a></h3>
+      <h3><img src="assets/icons/list-checks.svg" width="22" height="22" alt="" align="absmiddle">&nbsp;Personal Task Manager</h3>
       <p><strong>Problem:</strong> Daily tasks get scattered across notes, chats, and memory, so it's easy to lose track of what matters.</p>
       <p><strong>Solution:</strong> A personal task manager that keeps everything in one place.</p>
       <p><strong>Status:</strong> <img src="https://img.shields.io/badge/Paused-475569?style=flat-square" alt="Paused"> to be revisited</p>
