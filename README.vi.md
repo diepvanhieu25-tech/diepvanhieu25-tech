@@ -27,14 +27,17 @@ Mình coi trọng code rõ ràng, có kiểm thử, và được làm ra để d
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
+      <img src="assets/icons/eye.svg" width="32" height="32" alt="">
       <h3>01 · Quan sát</h3>
       <p>Tìm một điểm đau có thật, hiểu ai đang gặp nó và vì sao nó gây khó khăn.</p>
     </td>
     <td width="33%" valign="top" align="center">
+      <img src="assets/icons/puzzle.svg" width="32" height="32" alt="">
       <h3>02 · Chọn công nghệ</h3>
       <p>Chọn công nghệ đơn giản nhất giải quyết được vấn đề, dù đó là AI hay kỹ thuật thuần túy.</p>
     </td>
     <td width="33%" valign="top" align="center">
+      <img src="assets/icons/rocket.svg" width="32" height="32" alt="">
       <h3>03 · Triển khai &amp; đo lường</h3>
       <p>Xây dựng trọn vẹn, kiểm thử, rồi đối chiếu kết quả với vấn đề ban đầu.</p>
     </td>
@@ -43,7 +46,7 @@ Mình coi trọng code rõ ràng, có kiểm thử, và được làm ra để d
 
 ## Dự án
 
-### [Plumora](https://github.com/diepvanhieu25-tech/plumora) · *Nổi bật*
+### <img src="assets/icons/network.svg" width="22" height="22" alt="" align="absmiddle">&nbsp;[Plumora](https://github.com/diepvanhieu25-tech/plumora) · *Nổi bật*
 
 > **Vấn đề:** Người tự học kỹ thuật phần mềm thường học theo những danh sách video rời rạc. Họ bỏ qua kiến thức nền, không biết nên học gì tiếp theo và nhanh quên những gì đã học.
 >
@@ -63,7 +66,7 @@ Mình coi trọng code rõ ràng, có kiểm thử, và được làm ra để d
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/diepvanhieu25-tech/badminton-shop-be">DSPORT Nexus</a></h3>
+      <h3><img src="assets/icons/shopping-bag.svg" width="22" height="22" alt="" align="absmiddle">&nbsp;<a href="https://github.com/diepvanhieu25-tech/badminton-shop-be">DSPORT Nexus</a></h3>
       <p><strong>Vấn đề:</strong> Dụng cụ cầu lông có rất nhiều biến thể (trọng lượng, chu vi cán, size, căng cước) nên cửa hàng thể thao nhỏ khó bán hàng online.</p>
       <p><strong>Giải pháp:</strong> Nền tảng thương mại điện tử hoàn chỉnh gồm REST API và trang quản trị bằng Laravel, cửa hàng bằng Next.js, biến thể SKU động, thanh toán VNPay / COD, triển khai bằng Docker.</p>
       <p><strong>Trạng thái:</strong> <img src="https://img.shields.io/badge/Ho%E1%BA%A1t_%C4%91%E1%BB%99ng-2563EB?style=flat-square" alt="Hoạt động"> <img src="https://img.shields.io/badge/16_b%C3%A0i_test_%C4%91%E1%BA%A1t-0A1A3A?style=flat-square" alt="16 bài test đạt"></p>
@@ -72,7 +75,7 @@ Mình coi trọng code rõ ràng, có kiểm thử, và được làm ra để d
       <img src="https://img.shields.io/badge/MySQL-0A1A3A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL">
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/diepvanhieu25-tech/personal-task-manager">Personal Task Manager</a></h3>
+      <h3><img src="assets/icons/list-checks.svg" width="22" height="22" alt="" align="absmiddle">&nbsp;<a href="https://github.com/diepvanhieu25-tech/personal-task-manager">Personal Task Manager</a></h3>
       <p><strong>Vấn đề:</strong> Công việc hằng ngày nằm rải rác khắp ghi chú, tin nhắn và trí nhớ, nên rất dễ bỏ sót việc quan trọng.</p>
       <p><strong>Giải pháp:</strong> Ứng dụng quản lý công việc cá nhân, gom mọi thứ về một nơi.</p>
       <p><strong>Trạng thái:</strong> <img src="https://img.shields.io/badge/T%E1%BA%A1m_d%E1%BB%ABng-475569?style=flat-square" alt="Tạm dừng"> sẽ quay lại sau</p>
@@ -107,9 +110,9 @@ Mình coi trọng code rõ ràng, có kiểm thử, và được làm ra để d
 
 ## Hiện tại
 
-- **Đang nghiên cứu:** học tăng cường trên đồ thị cho lộ trình học cá nhân hóa (GNN-PPO)
-- **Đang học:** kiến trúc backend, kiểm thử và CI/CD, ứng dụng AI vào sản phẩm thật
-- **Sẵn sàng:** hợp tác trong các dự án giải quyết vấn đề thực tế, gần gũi đời sống
+- <img src="assets/icons/flask-conical.svg" width="16" height="16" alt="" align="absmiddle">&nbsp; **Đang nghiên cứu:** học tăng cường trên đồ thị cho lộ trình học cá nhân hóa (GNN-PPO)
+- <img src="assets/icons/book-open.svg" width="16" height="16" alt="" align="absmiddle">&nbsp; **Đang học:** kiến trúc backend, kiểm thử và CI/CD, ứng dụng AI vào sản phẩm thật
+- <img src="assets/icons/handshake.svg" width="16" height="16" alt="" align="absmiddle">&nbsp; **Sẵn sàng:** hợp tác trong các dự án giải quyết vấn đề thực tế, gần gũi đời sống
 
 <div align="center">
   <br>
