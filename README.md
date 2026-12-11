@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="A tangled knot of thread unwinding into a glowing blue graph network" width="100%">
+<img src="assets/banner-v2.svg" alt="A tangled knot of thread unwinding into a glowing blue graph network" width="100%">
 
 <p><strong>English</strong> · <a href="README.vi.md">Tiếng Việt</a></p>
 

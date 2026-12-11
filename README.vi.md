@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Cuộn chỉ rối được gỡ ra thành mạng đồ thị xanh phát sáng" width="100%">
+<img src="assets/banner-v2.svg" alt="Cuộn chỉ rối được gỡ ra thành mạng đồ thị xanh phát sáng" width="100%">
 
 <p><a href="README.md">English</a> · <strong>Tiếng Việt</strong></p>
 
