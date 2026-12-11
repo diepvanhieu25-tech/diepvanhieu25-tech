@@ -1,64 +1,117 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Water droplet and waves banner" width="100%">
+<img src="assets/banner.svg" alt="A tangled knot of thread unwinding into a glowing blue graph network" width="100%">
+
+<p><strong>English</strong> · <a href="README.vi.md">Tiếng Việt</a></p>
 
 <h1>Diep Van Hieu</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=560&lines=Software+Engineer+%2F+AI+Engineer;Building+backend+APIs+with+TypeScript+%26+Node.js;Researching+graph+reinforcement+learning+(GNN-PPO);Learning+by+shipping+real+projects)](https://github.com/diepvanhieu25-tech)
+<p><strong>Software Engineer · AI Engineer</strong><br>
+<em>Real problems first. The right technology second.</em></p>
 
-<br>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=620&lines=I+start+from+problems+people+actually+have;Then+pick+the+technology+that+fits+them;Graph+RL+for+personalized+learning+paths;From+tangled+problems+to+working+systems)](https://github.com/diepvanhieu25-tech)
 
-[![Email](https://img.shields.io/badge/Email-diepvanhieu25%40gmail.com-00b4d8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diepvanhieu25@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-diepvanhieu25--tech-03045e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/diepvanhieu25-tech)
-![Views](https://komarev.com/ghpvc/?username=diepvanhieu25-tech&label=Profile%20views&color=00b4d8&style=for-the-badge)
+[![Email](https://img.shields.io/badge/Email-diepvanhieu25%40gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diepvanhieu25@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-diepvanhieu25--tech-0A1A3A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/diepvanhieu25-tech)
 
 </div>
 
 ## About
 
-I'm a **Software Engineer and AI Engineer in training**. I build backend services and machine-learning systems, and I learn by shipping real projects. I like code that is clear, tested, and flows well.
+I'm a software and AI engineer who likes to **start from a real problem, not from a tool**. I look at where people actually get stuck: learners who don't know what to study next, small shops that can't sell online. Then I choose the technology that fits, whether that's a clean REST API, a well-designed database, or a graph reinforcement-learning policy.
 
-- **Working on:** personalized learning-path recommendation with graph reinforcement learning (GNN-PPO)
-- **Learning:** backend architecture, testing and CI/CD, applied AI
-- **Reach me:** [diepvanhieu25@gmail.com](mailto:diepvanhieu25@gmail.com)
+I care about code that is clear, tested, and built to be used, not just demoed.
 
-## Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,nodejs,express,postgres,mongodb,pytorch,docker,git,github,linux&perline=12&theme=dark" alt="Tech stack">
-</div>
-
-## Top Languages
-
-<div align="center">
-  <a href="https://github.com/diepvanhieu25-tech?tab=repositories">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diepvanhieu25-tech&layout=compact&langs_count=3&hide_border=true&bg_color=0a1a3a&title_color=00b4d8&text_color=caf0f8&card_width=420" alt="Top languages">
-  </a>
-</div>
-
-## Projects
+## How I Work
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <img src="assets/icon-plumora.svg" width="40" align="left" alt="plumora icon">
-      <h3>&nbsp;<a href="https://github.com/diepvanhieu25-tech/plumora">plumora</a></h3>
-      <p>Personalized multi-domain learning-path management and recommendation using graph reinforcement learning (GNN-PPO).</p>
-      <img src="https://img.shields.io/badge/Python-03045e?style=flat-square&logo=python&logoColor=90e0ef" alt="Python">
-      <img src="https://img.shields.io/badge/GNN--PPO-00b4d8?style=flat-square" alt="GNN-PPO">
-      <img src="https://img.shields.io/badge/AI-90e0ef?style=flat-square&labelColor=03045e" alt="AI">
+    <td width="33%" valign="top" align="center">
+      <h3>01 · Observe</h3>
+      <p>Find a real pain point and understand who has it and why it hurts.</p>
     </td>
-    <td width="50%" valign="top">
-      <img src="assets/icon-badminton.svg" width="40" align="left" alt="shuttlecock icon">
-      <h3>&nbsp;<a href="https://github.com/diepvanhieu25-tech/badminton-shop-be">badminton-shop-be</a></h3>
-      <p>Backend for a badminton shop: REST API, product and order management.</p>
-      <img src="https://img.shields.io/badge/TypeScript-03045e?style=flat-square&logo=typescript&logoColor=90e0ef" alt="TypeScript">
-      <img src="https://img.shields.io/badge/Node.js-00b4d8?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-      <img src="https://img.shields.io/badge/Backend-90e0ef?style=flat-square&labelColor=03045e" alt="Backend">
+    <td width="33%" valign="top" align="center">
+      <h3>02 · Fit the tech</h3>
+      <p>Choose the simplest technology that truly solves it, whether that's AI or plain engineering.</p>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>03 · Ship &amp; measure</h3>
+      <p>Build it end to end, test it, and check the result against the original problem.</p>
     </td>
   </tr>
 </table>
 
+## Projects
+
+### 🌱 [Plumora](https://github.com/diepvanhieu25-tech/plumora) · *Featured*
+
+> **Problem:** Self-taught engineers learn from unstructured playlists. They skip prerequisites, don't know what to learn next, and forget what they studied.
+>
+> **Solution:** Model Software Engineering skills as a prerequisite **knowledge graph (DAG)** and let a **graph reinforcement-learning policy (GNN-PPO)** recommend the next concept for each learner, with **Ebbinghaus spaced review** against forgetting and a **fatigue guardrail** that keeps the pace in the learner's zone of proximal development.
+>
+> **Result:** 33 SE concepts across 5 clusters · 33 hands-on engineering labs · RL policy trained over 3 seeds × 350k steps, passing 8/8 exit gates · 4 FastAPI microservices with CI 7/7 gates green.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0A1A3A?style=flat-square&logo=python&logoColor=38BDF8" alt="Python">
+  <img src="https://img.shields.io/badge/GNN--PPO-2563EB?style=flat-square" alt="GNN-PPO">
+  <img src="https://img.shields.io/badge/FastAPI-0A1A3A?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="FastAPI">
+  <img src="https://img.shields.io/badge/React_19-0A1A3A?style=flat-square&logo=react&logoColor=38BDF8" alt="React">
+  <img src="https://img.shields.io/badge/PostgreSQL-0A1A3A?style=flat-square&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Redis-0A1A3A?style=flat-square&logo=redis&logoColor=38BDF8" alt="Redis">
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏸 <a href="https://github.com/diepvanhieu25-tech/badminton-shop-be">DSPORT Nexus</a></h3>
+      <p><strong>Problem:</strong> Badminton gear comes in many variants (weight, grip, size, stringing), which makes selling online hard for small sports shops.</p>
+      <p><strong>Solution:</strong> A full e-commerce platform with a Laravel REST API and admin portal, a Next.js storefront, dynamic SKU variants, and VNPay / COD checkout, all running in Docker.</p>
+      <p><strong>Status:</strong> ✅ Working · 16 tests passing</p>
+      <img src="https://img.shields.io/badge/Laravel_12-0A1A3A?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel">
+      <img src="https://img.shields.io/badge/Next.js_16-0A1A3A?style=flat-square&logo=nextdotjs&logoColor=38BDF8" alt="Next.js">
+      <img src="https://img.shields.io/badge/MySQL-0A1A3A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL">
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗂️ <a href="https://github.com/diepvanhieu25-tech/personal-task-manager">Personal Task Manager</a></h3>
+      <p><strong>Problem:</strong> Daily tasks get scattered across notes, chats, and memory, so it's easy to lose track of what matters.</p>
+      <p><strong>Solution:</strong> A personal task manager that keeps everything in one place.</p>
+      <p><strong>Status:</strong> ⏸️ Paused, to be revisited</p>
+    </td>
+  </tr>
+</table>
+
+## Tech Stack
+
+<table>
+  <tr>
+    <td align="center" width="140"><strong>AI / ML</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=py,pytorch&theme=dark" alt="Python, PyTorch"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Backend</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,nodejs,express,fastapi,php,laravel&theme=dark" alt="TypeScript, Node.js, Express, FastAPI, PHP, Laravel"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Data</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Redis"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Frontend</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="React, Next.js, Tailwind CSS"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Tools</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,git,linux&theme=dark" alt="Docker, Nginx, GitHub Actions, Git, Linux"></td>
+  </tr>
+</table>
+
+## Currently
+
+- 🔬 **Researching:** graph reinforcement learning for personalized learning paths (GNN-PPO)
+- 📚 **Learning:** backend architecture, testing and CI/CD, applied AI in production
+- 🤝 **Open to:** collaborating on projects that solve real, everyday problems
+
 <div align="center">
-  <sub>Small drops, steady flow.</sub>
+  <br>
+  <sub>Untangling real problems, one thread at a time.</sub>
 </div>
