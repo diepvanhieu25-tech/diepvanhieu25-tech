@@ -43,7 +43,7 @@ I care about code that is clear, tested, and built to be used, not just demoed.
 
 ## Projects
 
-### 🌱 [Plumora](https://github.com/diepvanhieu25-tech/plumora) · *Featured*
+### [Plumora](https://github.com/diepvanhieu25-tech/plumora) · *Featured*
 
 > **Problem:** Self-taught engineers learn from unstructured playlists. They skip prerequisites, don't know what to learn next, and forget what they studied.
 >
@@ -63,19 +63,19 @@ I care about code that is clear, tested, and built to be used, not just demoed.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏸 <a href="https://github.com/diepvanhieu25-tech/badminton-shop-be">DSPORT Nexus</a></h3>
+      <h3><a href="https://github.com/diepvanhieu25-tech/badminton-shop-be">DSPORT Nexus</a></h3>
       <p><strong>Problem:</strong> Badminton gear comes in many variants (weight, grip, size, stringing), which makes selling online hard for small sports shops.</p>
       <p><strong>Solution:</strong> A full e-commerce platform with a Laravel REST API and admin portal, a Next.js storefront, dynamic SKU variants, and VNPay / COD checkout, all running in Docker.</p>
-      <p><strong>Status:</strong> ✅ Working · 16 tests passing</p>
+      <p><strong>Status:</strong> <img src="https://img.shields.io/badge/Working-2563EB?style=flat-square" alt="Working"> <img src="https://img.shields.io/badge/16_tests_passing-0A1A3A?style=flat-square" alt="16 tests passing"></p>
       <img src="https://img.shields.io/badge/Laravel_12-0A1A3A?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel">
       <img src="https://img.shields.io/badge/Next.js_16-0A1A3A?style=flat-square&logo=nextdotjs&logoColor=38BDF8" alt="Next.js">
       <img src="https://img.shields.io/badge/MySQL-0A1A3A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL">
     </td>
     <td width="50%" valign="top">
-      <h3>🗂️ <a href="https://github.com/diepvanhieu25-tech/personal-task-manager">Personal Task Manager</a></h3>
+      <h3><a href="https://github.com/diepvanhieu25-tech/personal-task-manager">Personal Task Manager</a></h3>
       <p><strong>Problem:</strong> Daily tasks get scattered across notes, chats, and memory, so it's easy to lose track of what matters.</p>
       <p><strong>Solution:</strong> A personal task manager that keeps everything in one place.</p>
-      <p><strong>Status:</strong> ⏸️ Paused, to be revisited</p>
+      <p><strong>Status:</strong> <img src="https://img.shields.io/badge/Paused-475569?style=flat-square" alt="Paused"> to be revisited</p>
     </td>
   </tr>
 </table>
@@ -107,9 +107,9 @@ I care about code that is clear, tested, and built to be used, not just demoed.
 
 ## Currently
 
-- 🔬 **Researching:** graph reinforcement learning for personalized learning paths (GNN-PPO)
-- 📚 **Learning:** backend architecture, testing and CI/CD, applied AI in production
-- 🤝 **Open to:** collaborating on projects that solve real, everyday problems
+- **Researching:** graph reinforcement learning for personalized learning paths (GNN-PPO)
+- **Learning:** backend architecture, testing and CI/CD, applied AI in production
+- **Open to:** collaborating on projects that solve real, everyday problems
 
 <div align="center">
   <br>
